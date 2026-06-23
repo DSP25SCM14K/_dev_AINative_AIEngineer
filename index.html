@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar - AI Engineer building durable agent workflows, document intelligence, RAG systems, and production backend platforms."
+    />
+    <title>Dev Kumar | AI Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="network-field" aria-hidden="true"></canvas>
+
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Dev Kumar home">
+        <span class="brand-mark">DK</span>
+        <span class="brand-copy">
+          <strong>Dev Kumar</strong>
+          <small>AI Engineer</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#architecture">Architecture</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+      </nav>
+      <a class="top-action" href="mailto:devkumar.dklv@gmail.com">Start a conversation</a>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/agent-control-plane-hero.png"
+          alt="Production AI control plane connecting documents, agent workflows, human checkpoints, storage, and observability"
+        />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Backend systems | Agentic AI | Document intelligence</p>
+          <h1 id="hero-title">Dev Kumar</h1>
+          <p class="hero-role">AI systems that keep their promises after the demo.</p>
+          <p class="hero-copy">
+            I build durable agent workflows, retrieval systems, document pipelines, and event-driven
+            backends where state, evaluation, observability, and human judgment are first-class architecture.
+          </p>
+          <div class="dynamic-signal" aria-live="polite">
+            <span class="signal-pulse" aria-hidden="true"></span>
+            <span>Engineering now:</span>
+            <strong id="dynamic-line">agents that pause, recover, and resume safely</strong>
+          </div>
+          <div class="hero-actions">
+            <a class="button primary" href="#architecture">Trace the system</a>
+            <a class="button secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          </div>
+        </div>
+        <div class="runtime-strip" aria-label="Production engineering focus">
+          <span><i></i> Orchestration</span>
+          <span><i></i> Retrieval</span>
+          <span><i></i> Persistence</span>
+          <span><i></i> Evaluation</span>
+        </div>
+      </section>
+
+      <section class="impact-band section-shell" aria-label="Career impact">
+        <p class="impact-label">Career signal / measurable outcomes</p>
+        <article class="impact-item reveal">
+          <strong data-count="8" data-suffix="+">0</strong>
+          <span>years shipping production software</span>
+        </article>
+        <article class="impact-item reveal">
+          <strong data-count="35" data-suffix="%">0</strong>
+          <span>higher answer accuracy</span>
+        </article>
+        <article class="impact-item reveal">
+          <strong data-count="1000" data-suffix="+">0</strong>
+          <span>daily agent-platform users</span>
+        </article>
+        <article class="impact-item reveal">
+          <strong data-count="99.99" data-suffix="%">0</strong>
+          <span>production uptime delivered</span>
+        </article>
+      </section>
+
+      <section class="section-shell thesis" aria-labelledby="thesis-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">The work behind the answer</p>
+          <h2 id="thesis-title">A useful agent is a distributed system with judgment.</h2>
+          <p>
+            The model is one component. Reliable outcomes come from explicit state, deterministic boundaries,
+            grounded context, controlled tools, review gates, replayable events, and telemetry that explains
+            what happened when the path is not predictable.
+          </p>
+        </div>
+        <div class="belief-grid">
+          <article class="belief reveal">
+            <span>01</span>
+            <h3>State outlives a request</h3>
+            <p>Checkpoint, resume, hydrate, and recover long-running work without asking users to start over.</p>
+          </article>
+          <article class="belief reveal">
+            <span>02</span>
+            <h3>Tools need contracts</h3>
+            <p>Typed inputs, scoped access, retries, idempotency, and observable failures make autonomy safer.</p>
+          </article>
+          <article class="belief reveal">
+            <span>03</span>
+            <h3>Evaluation is continuous</h3>
+            <p>Task completion, accuracy attribution, cost, and regressions belong beside application metrics.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="architecture-section" id="architecture" aria-labelledby="architecture-title">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Agent runtime anatomy</p>
+            <h2 id="architecture-title">From unstructured input to reviewed action.</h2>
+            <p>
+              A production workflow is designed for interruption. Every transition carries context,
+              every side effect has a boundary, and every uncertain decision can reach a human before it reaches production.
+            </p>
+          </div>
+
+          <div class="agent-map reveal" aria-label="Production agent architecture diagram">
+            <svg class="map-lines" viewBox="0 0 1200 620" preserveAspectRatio="none" aria-hidden="true">
+              <path class="path path-a" d="M110 165 C245 165 235 310 370 310 S510 165 625 165 S760 310 890 310 S1015 165 1095 165" />
+              <path class="path path-b" d="M110 455 C245 455 235 310 370 310 S510 455 625 455 S760 310 890 310 S1015 455 1095 455" />
+              <path class="path path-c" d="M370 310 C500 310 520 310 625 310 S765 310 890 310" />
+            </svg>
+            <article class="map-node input node-1">
+              <small>01 / Inputs</small>
+              <h3>Documents &amp; Events</h3>
+              <p>OCR, PDFs, APIs, queues, user intent</p>
+            </article>
+            <article class="map-node context node-2">
+              <small>02 / Ground</small>
+              <h3>Context Engine</h3>
+              <p>Chunking, metadata, pgvector, reranking</p>
+            </article>
+            <article class="map-node orchestrator node-3">
+              <small>03 / Decide</small>
+              <h3>Agent Graph</h3>
+              <p>State machine, routing, tools, retries</p>
+            </article>
+            <article class="map-node human node-4">
+              <small>04 / Review</small>
+              <h3>Human Gate</h3>
+              <p>Approve, edit, reject, resume</p>
+            </article>
+            <article class="map-node action node-5">
+              <small>05 / Act</small>
+              <h3>Tool Runtime</h3>
+              <p>MCP, APIs, bounded side effects</p>
+            </article>
+            <article class="map-node state node-6">
+              <small>Persistence</small>
+              <h3>Durable State</h3>
+              <p>PostgreSQL, checkpoints, event history</p>
+            </article>
+            <article class="map-node observe node-7">
+              <small>Operations</small>
+              <h3>Evaluation Loop</h3>
+              <p>Quality, latency, cost, regressions</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell craft" aria-labelledby="craft-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Engineering conviction</p>
+          <h2 id="craft-title">The best part starts when the prototype works.</h2>
+        </div>
+        <div class="craft-track">
+          <article class="craft-point reveal">
+            <span>Explore</span>
+            <h3>Find the smallest truthful experiment.</h3>
+            <p>Make uncertainty visible early with real documents, real tools, and a measurable success condition.</p>
+          </article>
+          <article class="craft-point reveal">
+            <span>Harden</span>
+            <h3>Design every failure as a recoverable state.</h3>
+            <p>Retries are not enough. Workflows need idempotency, checkpoints, validation, and clear operator controls.</p>
+          </article>
+          <article class="craft-point reveal">
+            <span>Operate</span>
+            <h3>Learn from every run without losing trust.</h3>
+            <p>Evaluation traces, cost signals, review outcomes, and incident notes turn production behavior into better systems.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience-section" id="experience" aria-labelledby="experience-title">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Experience</p>
+            <h2 id="experience-title">Production AI backed by serious backend engineering.</h2>
+            <p>Every work-experience bullet from the resume is included below.</p>
+          </div>
+          <div class="experience-list">
+            <article class="role reveal">
+              <div class="role-meta">
+                <span>Mar 2025 - Present</span>
+                <h3>Sprouts AI</h3>
+                <p>Software Engineer (Agentic AI / Backend)<br />Chicago, IL</p>
+              </div>
+              <ul>
+                <li>Architected a production multi-agent workflow orchestration system in Python and TypeScript on LangGraph state machines with human-in-the-loop oversight, tool routing, context windowing, retry semantics, and MCP tool generation from OpenAPI specs, sustaining sub-second latency for 1K+ daily users across long-running agentic processes.</li>
+                <li>Built document intelligence pipelines that extract, classify, and validate tax and financial documents across dozens of formats using OCR, layout-aware parsing, table and key-value extraction, and business-rule validation, reliably handling noisy scans, multi-page PDFs, and inconsistent layouts.</li>
+                <li>Designed a RAG tax Q&amp;A system over IRS-style documents on AWS Bedrock (Claude, Titan-style embeddings) with chunking, metadata tagging, citation-aware retrieval, and cross-encoder reranking, lifting answer accuracy 35% while validating extracted numerical fields.</li>
+                <li>Engineered workflow state management for long-running agents (state hydration, checkpoint/resume, and failure recovery across distributed services) backed by PostgreSQL schema design, migrations, and AWS SQS event-driven job execution.</li>
+                <li>Stood up evaluation and observability for non-deterministic agent output (task-completion rates, accuracy attribution, per-action cost tracking, regression detection) with validation rules and human review gates, shipped via CI/CD (GitHub Actions, Pytest) with monitoring and incident response.</li>
+              </ul>
+            </article>
+
+            <article class="role reveal">
+              <div class="role-meta">
+                <span>Aug 2023 - Mar 2025</span>
+                <h3>Resilience Inc</h3>
+                <p>Software Engineer (Backend / Platform)<br />Chicago, IL</p>
+              </div>
+              <ul>
+                <li>Architected event-driven backend services and REST APIs in Python and TypeScript / Node.js using message queues and async processing to power ML-driven personalization, cutting page-load time 30% across 10K+ users.</li>
+                <li>Designed multi-tenant PostgreSQL schemas with tenant-scoped data, access control, query optimization, and migrations, supporting enterprise-grade features from design through deployment and ongoing operations.</li>
+                <li>Built distributed data pipelines and backend APIs feeding product analytics and model evaluation, enabling regression detection and data-driven decisions for downstream AI use cases.</li>
+                <li>Drove the full delivery lifecycle (testing, CI/CD via GitHub Actions, containerized deployment, monitoring, incident response) for reliable, frequent releases across frontend and backend.</li>
+              </ul>
+            </article>
+
+            <article class="role reveal">
+              <div class="role-meta">
+                <span>Apr 2018 - Aug 2023</span>
+                <h3>Tata Steel</h3>
+                <p>Software Engineer (Backend &amp; Data Platform)</p>
+              </div>
+              <ul>
+                <li>Architected cloud-native Java and Python microservices and event-driven data pipelines on AWS, achieving 40% API-response improvement and 99.99% uptime in production at enterprise scale.</li>
+                <li>Designed relational schemas, query optimization, and migrations on PostgreSQL for high-throughput services, ensuring data integrity and recoverability across distributed systems.</li>
+                <li>Led a cross-functional engineering team through the full SDLC (requirements, implementation, testing, deployment monitoring, and post-deployment incident triage) at enterprise scale.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell projects" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected systems</p>
+          <h2 id="projects-title">Agents, data, infrastructure, and product work.</h2>
+          <p>Use the filters to move between the layers. Source links are included for every project; live demos are included where published.</p>
+        </div>
+        <div class="project-filters reveal" role="group" aria-label="Project filters">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="ai">AI &amp; Agents</button>
+          <button class="filter" type="button" data-filter="data">Data</button>
+          <button class="filter" type="button" data-filter="systems">Systems</button>
+          <button class="filter" type="button" data-filter="product">Products</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal" data-category="ai product"><span class="project-type">Agentic commerce</span><h3>AskMyStore</h3><p>LangGraph orchestration, retrieval, and tool use over store data in a deployed conversational product.</p><div class="tag-row"><span>LangGraph</span><span>RAG</span><span>Serverless</span></div><div class="project-links"><a href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Live demo</a><a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="ai"><span class="project-type">Multi-agent runtime</span><h3>AgentFlow</h3><p>Agent orchestration experiments with tools, state transitions, and structured multi-step execution.</p><div class="tag-row"><span>Agents</span><span>Python</span><span>Tools</span></div><div class="project-links"><a href="https://github.com/devthedevil/openAI-Agent-SDK" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="ai"><span class="project-type">Conversational retrieval</span><h3>LangChain Chat With Search</h3><p>A search-grounded assistant combining model reasoning with external information retrieval.</p><div class="tag-row"><span>LangChain</span><span>Search</span><span>LLM</span></div><div class="project-links"><a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="ai systems"><span class="project-type">Tool protocol</span><h3>MCP</h3><p>Model Context Protocol servers and tool interfaces for composable AI integrations.</p><div class="tag-row"><span>MCP</span><span>Protocol</span><span>Tools</span></div><div class="project-links"><a href="https://github.com/devthedevil/MCP" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="ai data product"><span class="project-type">Market intelligence</span><h3>TradeSentinel</h3><p>A deployed market-analysis product connecting financial data to decision-ready signals.</p><div class="tag-row"><span>AI</span><span>Finance</span><span>Web</span></div><div class="project-links"><a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Live demo</a><a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="data"><span class="project-type">Streaming analytics</span><h3>Real-Time Stock Market Pipeline</h3><p>A real-time pipeline for ingesting, transforming, and analyzing market events.</p><div class="tag-row"><span>Streaming</span><span>Analytics</span><span>Cloud</span></div><div class="project-links"><a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="data systems"><span class="project-type">Low-latency data</span><h3>CME MDP 3.0 Feed Handler</h3><p>A C++ multicast market-data handler focused on protocol parsing and deterministic throughput.</p><div class="tag-row"><span>C++</span><span>UDP</span><span>Market data</span></div><div class="project-links"><a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="systems"><span class="project-type">Kernel engineering</span><h3>Character Device Driver</h3><p>A Linux character device driver exploring kernel interfaces and device I/O semantics.</p><div class="tag-row"><span>C</span><span>Linux</span><span>Kernel</span></div><div class="project-links"><a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="systems"><span class="project-type">Operating systems</span><h3>EXPOS</h3><p>An experimental operating system spanning process, memory, files, interrupts, and system calls.</p><div class="tag-row"><span>OS</span><span>Systems</span><span>Architecture</span></div><div class="project-links"><a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="systems"><span class="project-type">Processor design</span><h3>16-Bit RISC Processor</h3><p>A hardware lab project exploring instruction design and compact processor organization.</p><div class="tag-row"><span>RISC</span><span>Hardware</span><span>Digital logic</span></div><div class="project-links"><a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="systems product"><span class="project-type">Cloud-native platform</span><h3>Voting App</h3><p>A containerized distributed application deployed through Kubernetes services and workloads.</p><div class="tag-row"><span>Kubernetes</span><span>Docker</span><span>Services</span></div><div class="project-links"><a href="https://github.com/devthedevil/Kubernetes-K8" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="product"><span class="project-type">Web product</span><h3>STRANGERS</h3><p>A deployed React experience demonstrating responsive interaction and end-to-end delivery.</p><div class="tag-row"><span>React</span><span>Web</span><span>Vercel</span></div><div class="project-links"><a href="https://strangers-react.vercel.app/" target="_blank" rel="noreferrer">Live demo</a><a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="ai product"><span class="project-type">Hiring workflow</span><h3>HireLoop</h3><p>A product exploring modern recruiting workflows and intelligent candidate experiences.</p><div class="tag-row"><span>Full stack</span><span>Hiring</span><span>AI</span></div><div class="project-links"><a href="https://github.com/devthedevil/hireloop" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="product"><span class="project-type">iOS audio</span><h3>Pitch Perfect</h3><p>An iOS application for recording, playback, and real-time voice transformation.</p><div class="tag-row"><span>iOS</span><span>Swift</span><span>Audio</span></div><div class="project-links"><a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="product"><span class="project-type">Android game</span><h3>Tic Tac Toe</h3><p>A compact Android game built around clear state transitions and interaction feedback.</p><div class="tag-row"><span>Android</span><span>Game</span><span>Mobile</span></div><div class="project-links"><a href="https://github.com/devthedevil/TicTacToe-Game" target="_blank" rel="noreferrer">Source code</a></div></article>
+        </div>
+      </section>
+
+      <section class="research-section" id="research" aria-labelledby="research-title">
+        <div class="section-shell research-layout">
+          <article class="research-feature reveal">
+            <p class="eyebrow">IEEE publication</p>
+            <h2 id="research-title">Recommendation systems studied from evidence, not assumption.</h2>
+            <p>
+              A comparative study of recommendation approaches, feature engineering, and the evaluation choices
+              behind useful personalization.
+            </p>
+            <div class="research-links">
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Read paper</a>
+              <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source code</a>
+              <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </article>
+          <aside class="skill-panel reveal" aria-label="Technical skills">
+            <p class="eyebrow">Working set</p>
+            <div class="skill-cloud">
+              <span>Python 3.12</span><span>TypeScript</span><span>Node.js</span><span>Fastify</span>
+              <span>LangGraph</span><span>LangChain</span><span>MCP</span><span>AWS Bedrock</span>
+              <span>RAG</span><span>pgvector</span><span>Pinecone</span><span>PostgreSQL</span>
+              <span>SQS</span><span>Kafka</span><span>RabbitMQ</span><span>gRPC</span>
+              <span>OCR</span><span>Document AI</span><span>React</span><span>Next.js</span>
+              <span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>GitHub Actions</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-shell contact-inner reveal">
+          <p class="eyebrow">Build with intent</p>
+          <h2 id="contact-title">Complex systems. Clear contracts. Useful outcomes.</h2>
+          <p>
+            I care about the stretch between an impressive AI capability and a dependable product:
+            the architecture, testing, operating discipline, and small decisions that let people trust it.
+          </p>
+          <div class="contact-actions">
+            <a class="button primary" href="mailto:devkumar.dklv@gmail.com">devkumar.dklv@gmail.com</a>
+            <a class="button secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">Explore GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
